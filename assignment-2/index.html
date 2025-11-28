@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Company Page - Responsive Grid Layout</title>
+    <!-- Load Tailwind CSS utility classes for responsive design -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Link to the external stylesheet for custom colors and animation -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-gray-50">
+
+    <!-- 1. Top Logo Bar (Black) -->
+    <div class="bg-gray-900 text-white py-3">
+        <div class="container mx-auto max-w-7xl px-4 text-center">
+            <span class="text-sm font-semibold tracking-widest hover:animate-spin">LOGO</span>
+        </div>
+    </div>
+
+    <!-- 2. Navigation Bar (Bright Red/Pink) -->
+    <!-- Custom class .bg-screenshot-red is used -->
+    <nav class="bg-screenshot-red shadow-lg">
+        <div class="container mx-auto max-w-7xl px-4">
+            <div class="flex justify-center sm:justify-start space-x-6 py-3">
+                <!-- Navigation links. Text size and spacing adjust automatically. -->
+                <a href="#" class="text-white hover:text-gray-200 font-medium transition duration-150">Home</a>
+                <a href="#" class="text-white hover:text-gray-200 font-medium transition duration-150">About</a>
+                <a href="#" class="text-white hover:text-gray-200 font-medium transition duration-150">Services</a>
+                <a href="#" class="text-white hover:text-gray-200 font-medium transition duration-150">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 3. Hero Section (Blue Background) -->
+    <!-- Custom class .bg-screenshot-hero is used -->
+    <section class="bg-screenshot-hero h-96 flex items-center justify-center text-white p-4">
+        <div class="container mx-auto max-w-7xl text-center">
+            <h1 class="text-3xl sm:text-4xl md:text-5xl font-extrabold mb-2">
+                Welcome to Our Site
+            </h1>
+            <p class="text-lg sm:text-xl opacity-80">
+                Discover amazing experiences
+            </p>
+        </div>
+    </section>
+
+    <!-- 4. About Our Company Section (Dark Grey Background) - Uses Grid Layout -->
+    <!-- Custom class .bg-screenshot-dark is used -->
+    <section class="bg-screenshot-dark text-white py-12 md:py-16 px-4">
+        <div class="container mx-auto max-w-7xl">
+            <h2 class="text-3xl sm:text-4xl font-bold mb-6">
+                About Our Company
+            </h2>
+            <!-- 
+                Grid Layout for Content Blocks:
+                - Default (Mobile/Tablet): 1 column (grid-cols-1)
+                - Large Screens (Desktop): 2 columns (lg:grid-cols-2)
+            -->
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 text-lg text-gray-200">
+                <!-- Block 1 -->
+                <p>
+                    We are dedicated to providing exceptional service and innovative solutions to meet your needs. Our team of experts works tirelessly to ensure customer satisfaction.
+                </p>
+                <!-- Block 2 -->
+                <p>
+                    With years of experience in the industry, we've helped thousands of clients achieve their goals and transform their businesses. Our commitment to excellence and attention to detail sets us apart from the competition.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Special Offer Section (Yellow Background) -->
+    <section class="bg-yellow-500 py-12 md:py-16 px-4 text-center">
+        <div class="container mx-auto max-w-7xl">
+            <h2 class="text-3xl sm:text-4xl font-extrabold text-gray-900 mb-6">
+                Special Offer!
+            </h2>
+            <!-- CTA Button with Animation class .cta-button -->
+            <button class="cta-button bg-gray-800 text-white font-bold py-3 px-8 rounded-lg shadow-xl hover:bg-gray-700 transition duration-300 transform hover:animate-bounce" role="button">
+                Get Started Today
+            </button>
+        </div>
+    </section>
+
+    <!-- 6. Why Choose Us? Section (Bright Green Background) -->
+    <!-- Custom class .bg-screenshot-green is used -->
+    <section class="bg-screenshot-green text-white py-12 md:py-16 px-4">
+        <div class="container mx-auto max-w-7xl">
+            <h2 class="text-3xl sm:text-4xl font-bold mb-8 text-center sm:text-left">
+                Why Choose Us?
+            </h2>
+            
+            <!-- Checklist items using flex for a clean, stacked layout -->
+            <div class="space-y-4 text-xl">
+                <div class="flex items-center space-x-3">
+                    <svg class="w-6 h-6 text-yellow-300 flex-shrink-0 hover:animate-bounce" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"></path></svg>
+                    <span>24/7 Customer Support</span>
+                </div>
+                <div class="flex items-center space-x-3">
+                    <svg class="w-6 h-6 text-yellow-300 flex-shrink-0 hover:animate-bounce" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"></path></svg>
+                    <span>Industry Leading Experts</span>
+                </div>
+                <div class="flex items-center space-x-3">
+                    <svg class="w-6 h-6 text-yellow-300 flex-shrink-0 hover:animate-bounce" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"></path></svg>
+                    <span>Satisfaction Guaranteed</span>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- 7. Bottom Image Section -->
+    <section class="relative h-64 sm:h-80 md:h-96 w-full overflow-hidden">
+        <!-- Placeholder image to mimic the coding workspace in the screenshot -->
+        <img 
+            src="https://placehold.co/1200x400/333/fff?text=Professional+Workspace"
+            alt="Professional Workspace with Laptop and Code Editor"
+            class="object-cover w-full h-full hover:animate-pulse"
+            onerror="this.onerror=null; this.src='https://placehold.co/1200x400/333/fff?text=Image+Placeholder';"
+        >
+        <!-- Slight overlay for better visual integration -->
+        <div class="absolute inset-0 bg-gray-900 opacity-20"></div>
+    </section>
+
+</body>
+</html>

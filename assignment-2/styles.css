@@ -1,0 +1,37 @@
+/* Define custom colors based on the screenshot for easy reference in Tailwind */
+.bg-screenshot-red {
+    background-color: #ff3859;
+}
+
+.bg-screenshot-hero {
+    /* Mimics the dark blue/indigo gradient background of the hero section */
+    background: linear-gradient(135deg, #16366f 0%, #0d214d 100%);
+}
+
+.bg-screenshot-dark {
+    background-color: #333333;
+}
+
+.bg-screenshot-green {
+    background-color: #00bf80;
+}
+
+/* Animation for the button: a subtle pulse on hover/focus */
+@keyframes pulse-once {
+    /* Start scale and no shadow */
+    0% { transform: scale(1); box-shadow: 0 0 0 0 rgba(0, 0, 0, 0.4); }
+    /* Peak scale and shadow fades out */
+    50% { transform: scale(1.03); box-shadow: 0 0 0 10px rgba(0, 0, 0, 0); }
+    /* Return to original state */
+    100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(0, 0, 0, 0); }
+}
+
+/* Apply the animation on hover to the CTA button */
+.cta-button:hover {
+    animation: pulse-once 0.6s ease-out;
+}
+
+/* Set default font to Inter for the entire body */
+body {
+    font-family: 'Inter', sans-serif;
+}
